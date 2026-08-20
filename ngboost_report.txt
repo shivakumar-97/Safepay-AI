@@ -1,0 +1,15 @@
+NGBoost Accuracy: 80.00%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.78      0.83      0.81      2005
+           1       0.82      0.77      0.79      1995
+
+    accuracy                           0.80      4000
+   macro avg       0.80      0.80      0.80      4000
+weighted avg       0.80      0.80      0.80      4000
+
+Confusion Matrix:
+[[1667  338]
+ [ 462 1533]]
